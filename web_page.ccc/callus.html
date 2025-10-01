@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Call Us - Lush</title>
+  <style>
+    /* Reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #e3e9e6;
+      color: #223;
+      line-height: 1.5;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 48px;
+      background: #e3e9e6;
+      border-bottom: 1px solid #d6ddd8;
+    }
+    .logo { font-size: 1.6rem; font-weight: 700; color: #123b1e; }
+    .logo span { margin-left: 6px; }
+
+    nav { flex: 1; text-align: center; }
+    nav a { margin: 0 12px; text-decoration: none; color: #345; font-weight: 600; }
+    nav a.active { border-bottom: 2px solid #2d5d4b; padding-bottom: 2px; }
+
+    .btn-call {
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: 1px solid #2d5d4b;
+      background: white;
+      color: #2d5d4b;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .btn-call:hover { background: #2d5d4b; color: #fff; }
+
+    /* Page container */
+    .container {
+      max-width: 1100px;
+      background: #fff;
+      margin: 26px auto;
+      padding: 28px;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    }
+
+    h1 { text-align: center; color: #1b3d1b; margin-bottom: 18px; }
+    p.lead { text-align: center; color: #3b5046; margin-bottom: 24px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 22px;
+      align-items: start;
+    }
+
+    /* Left column: contact + form */
+    .contact-card {
+      padding: 20px;
+      border-radius: 8px;
+      background: linear-gradient(180deg, #fbfffb, #ffffff);
+      border: 1px solid #e6efe8;
+    }
+
+    .phone-cta {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .phone-cta .phone-bubble {
+      background: #2d5d4b;
+      color: #fff;
+      width: 84px;
+      height: 84px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+    .phone-cta .phone-details { font-size: 1.05rem; }
+    .phone-cta .phone-details a {
+      display: inline-block;
+      margin-top: 6px;
+      color: #2d5d4b;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .phone-cta .phone-details a:hover { text-decoration: underline; }
+
+    /* contact form */
+    form.contact-form {
+      margin-top: 10px;
+      display: grid;
+      gap: 12px;
+    }
+    .row { display: flex; gap: 12px; }
+    input[type="text"], input[type="email"], textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #cfd9d1;
+      font-size: 1rem;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+
+    .btn-submit {
+      width: fit-content;
+      padding: 10px 18px;
+      background: #2d5d4b;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-submit:active { transform: translateY(1px); }
+
+    .meta {
+      margin-top: 12px;
+      color: #51655a;
+      font-size: 0.95rem;
+    }
+
+    /* Right column: hours, address, map placeholder */
+    .sidebar {
+      padding: 18px;
+      border-radius: 8px;
+      border: 1px solid #e6efe8;
+      background: #fafcf9;
+    }
+    .sidebar h3 { margin-bottom: 10px; color: #234a33; }
+    .sidebar p { margin-bottom: 10px; color: #345; }
+
+    .map {
+      height: 180px;
+      border-radius: 8px;
+      background: linear-gradient(180deg,#e8f3e9,#ffffff);
+      display: grid;
+      place-items: center;
+      color: #78967f;
+      font-weight: 700;
+      border: 1px dashed #cfe6d2;
+    }
+
+    /* small note */
+    .note {
+      font-size: 0.95rem;
+      margin-top: 12px;
+      color: #556a60;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .grid { grid-template-columns: 1fr; }
+      .sidebar { order: 2; margin-top: 12px; }
+    }
+    @media (max-width: 480px) {
+      header { padding: 14px; }
+      .container { margin: 16px; padding: 18px; }
+      .phone-cta { flex-direction: row; gap: 12px; }
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Lush<span>🌿</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="third.html">About</a>
+      <a href="fourth.html">Planters</a>
+      <a href="five.html">Contact</a>
+      <a href="second.html">Plants</a>
+    </nav>
+    <a href="callus.html" class="btn-call">Call Us</a>
+  </header>
+
+  <main class="container" role="main">
+    <h1>Contact & Call Us</h1>
+    <p class="lead">We're happy to help — phone, message or visit. Choose the way that suits you best.</p>
+
+    <div class="grid">
+      <!-- LEFT: phone CTA + form -->
+      <section class="contact-card" aria-labelledby="contact-title">
+        <h2 id="contact-title" style="margin-bottom:10px; color:#123b1e;">Quick Call</h2>
+
+        <div class="phone-cta" aria-hidden="false">
+          <div class="phone-bubble">📞</div>
+          <div class="phone-details">
+            <div style="font-size:1.05rem; color:#223; font-weight:700;">Office Phone</div>
+            <!-- click to call on mobile/desktop that supports tel: -->
+            <a href="tel:+911234567890" title="Call Lush">+91 12345 67890</a>
+            <div class="meta">Mon - Sat: 9:00 AM - 6:00 PM</div>
+          </div>
+        </div>
+
+        <hr style="border: none; border-top: 1px solid #eef4ee; margin: 12px 0 18px;">
+
+        <h3 style="color:#234a33; margin-bottom:8px;">Send Us a Message</h3>
+        <form class="contact-form" id="contactForm" onsubmit="return submitContactForm(event);">
+          <div class="row">
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <input type="email" id="email" name="email" placeholder="Your email" required />
+          </div>
+          <textarea id="message" name="message" placeholder="Tell us about your question or order" required></textarea>
+
+          <div style="display:flex; gap:12px; align-items:center;">
+            <button class="btn-submit" type="submit">Send Message</button>
+            <div id="formStatus" style="color:#2d5d4b; font-weight:700;"></div>
+          </div>
+
+          <div class="note">We will respond within one business day. For urgent matters please call the phone number above.</div>
+        </form>
+      </section>
+
+      <!-- RIGHT: Sidebar with address and map placeholder -->
+      <aside class="sidebar" aria-label="Contact details">
+        <h3>Visit Us</h3>
+        <p><strong>Address:</strong><br>Green Street 10, Plant District, CityName, PIN 123456</p>
+
+        <h3>Office Hours</h3>
+        <p>Mon - Sat: 9:00 AM - 6:00 PM<br>Sun: Closed</p>
+
+        <h3>Find Us</h3>
+        <div class="map"><img src="download.jpg" alt="Description of the image" /></div>
+
+        <p style="margin-top:12px; font-size:0.95rem; color:#556a60;">
+          Pro tip: On phones, tap the phone number to call instantly.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    // Basic client-side "submit" handling (no server). Replace with your backend endpoint when ready.
+    function submitContactForm(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const statusEl = document.getElementById('formStatus');
+
+      // basic validation
+      if (!name || !email || !message) {
+        statusEl.textContent = 'Please fill all fields.';
+        statusEl.style.color = '#b33';
+        return false;
+      }
+
+      // Simulate success (you would post data to your server here)
+      statusEl.style.color = '#2d5d4b';
+      statusEl.textContent = 'Sending...';
+
+      setTimeout(() => {
+        statusEl.textContent = 'Thanks — we received your message!';
+        // optionally clear form
+        document.getElementById('contactForm').reset();
+      }, 900);
+
+      return false;
+    }
+  </script>
+</body>
+</html>
